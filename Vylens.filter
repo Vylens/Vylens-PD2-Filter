@@ -1123,8 +1123,8 @@ ItemDisplay[(xpl OR 7bt OR 7m7 OR 7bk OR 7b8 OR 8ls OR amd OR 9gm OR 9la OR 7wa)
 ItemDisplay[(7fl OR 7wh OR 7gm OR 7b7 OR 7gd OR 7s8 OR 7pa OR 7wc) UNI !ETH !ID !ALLDISCOVERED]: %UNIGRAIL_T3%
 ItemDisplay[(7fl OR 7wh OR 7gm OR 7b7 OR 7gd OR 7s8 OR 7pa OR 7wc) UNI !ETH !ID ALLDISCOVERED]: %UNI_T3%
 // Weapons
-ItemDisplay[(obe OR 7xf OR 7ga OR 7cr OR 7ts OR 6lw OR 8rx OR 8ws OR 6bs OR 7bw OR 7ws OR 7tw OR 6cs) UNI !ID !ALLDISCOVERED]: %UNIGRAIL_T3%
-ItemDisplay[(obe OR 7xf OR 7ga OR 7cr OR 7ts OR 6lw OR 8rx OR 8ws OR 6bs OR 7bw OR 7ws OR 7tw OR 6cs) UNI !ID ALLDISCOVERED]: %UNI_T3%
+ItemDisplay[(obe OR 7xf OR 7ga OR 7cr OR 7ts OR 6lw OR 8ws OR 6bs OR 7bw OR 7ws OR 7tw OR 6cs) UNI !ID !ALLDISCOVERED]: %UNIGRAIL_T3%
+ItemDisplay[(obe OR 7xf OR 7ga OR 7cr OR 7ts OR 6lw OR 8ws OR 6bs OR 7bw OR 7ws OR 7tw OR 6cs) UNI !ID ALLDISCOVERED]: %UNI_T3%
 
 // --- 2 STARS - LOWLVL OR NICHE ITEMS WITH LOW VALUE, BUT COMMONLY USED ------------------------------------
 // Helms
@@ -1167,8 +1167,8 @@ ItemDisplay[(7ha OR 7gi OR 7sp OR 9bs OR 9gs OR 7sr OR 7br OR am5) UNI ETH !ID F
 ItemDisplay[(7p7 OR 7bt OR 7m7 OR 7bk OR 7b8 OR 8ls OR amd OR 7wa) UNI !ETH !ID FILTLVL<7 !ALLDISCOVERED]: %UNIGRAIL_T2%
 ItemDisplay[(7p7 OR 7bt OR 7m7 OR 7bk OR 7b8 OR 8ls OR amd OR 7wa) UNI !ETH !ID FILTLVL<7 ALLDISCOVERED]: %UNI_T2%
 // Weapons
-ItemDisplay[(7yw OR 7mp OR 8hx OR 9wh OR 9ls OR 9gd OR 7ta OR 9s8 OR 8s8 OR 8lw OR 6sw OR 8mx OR 6hx OR 9gw OR 7qs OR 9tw OR 7wb OR 7cs OR 7lw OR oba OR ame OR 6l7 OR 7ls OR 9m9 OR 9bw OR amf OR amb) UNI !ID FILTLVL<7 !ALLDISCOVERED]: %UNIGRAIL_T2%
-ItemDisplay[(7yw OR 7mp OR 8hx OR 9wh OR 9ls OR 9gd OR 7ta OR 9s8 OR 8s8 OR 8lw OR 6sw OR 8mx OR 6hx OR 9gw OR 7qs OR 9tw OR 7wb OR 7cs OR 7lw OR oba OR ame OR 6l7 OR 7ls OR 9m9 OR 9bw OR amf OR amb) UNI !ID FILTLVL<7 ALLDISCOVERED]: %UNI_T2%
+ItemDisplay[(7yw OR 7mp OR 8hx OR 9wh OR 9ls OR 9gd OR 7ta OR 9s8 OR 8s8 OR 8lw OR 6sw OR 8mx OR 6hx OR 9gw OR 7qs OR 9tw OR 7wb OR 7cs OR 7lw OR oba OR ame OR 6l7 OR 7ls OR 9m9 OR 9bw OR amf OR amb OR 8rx) UNI !ID FILTLVL<7 !ALLDISCOVERED]: %UNIGRAIL_T2%
+ItemDisplay[(7yw OR 7mp OR 8hx OR 9wh OR 9ls OR 9gd OR 7ta OR 9s8 OR 8s8 OR 8lw OR 6sw OR 8mx OR 6hx OR 9gw OR 7qs OR 9tw OR 7wb OR 7cs OR 7lw OR oba OR ame OR 6l7 OR 7ls OR 9m9 OR 9bw OR amf OR amb OR 8rx) UNI !ID FILTLVL<7 ALLDISCOVERED]: %UNI_T2%
 // Quivers Exceptional/Elite
 ItemDisplay[(aqv3 OR cqv2 OR cqv3) UNI !ID FILTLVL<7 !ALLDISCOVERED]: %UNIGRAIL_T2%
 ItemDisplay[(aqv3 OR cqv2 OR cqv3) UNI !ID FILTLVL<7 ALLDISCOVERED]: %UNI_T2%
